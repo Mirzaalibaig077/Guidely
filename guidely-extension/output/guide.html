@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guidely</title>
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="logo">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="10" fill="#6366f1"/>
+            <path d="M8 12l3 3 5-5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Guidely</span>
+        </div>
+        <div class="divider"></div>
+        <input id="guide-title" class="title-input" type="text" value="Untitled Guide" spellcheck="false">
+      </div>
+      <div class="topbar-right">
+        <span id="step-counter" class="step-counter">1 / 1</span>
+        <button id="btn-mode" class="btn-action">Presentation</button>
+        <div class="export-wrap">
+          <button id="btn-export" class="btn-action" aria-haspopup="true" aria-expanded="false">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span id="btn-export-label">Export</span>
+            <svg class="caret" width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div id="export-menu" class="export-menu hidden" role="menu">
+            <button class="export-opt" data-format="png" role="menuitem">Image (PNG)</button>
+            <button class="export-opt" data-format="pdf" role="menuitem">Document (PDF)</button>
+            <button class="export-opt" data-format="gif" role="menuitem">Animated GIF</button>
+            <button class="export-opt" data-format="video" role="menuitem">Video (WebM)</button>
+            <div class="export-menu-sep"></div>
+            <button class="export-opt" data-format="html" role="menuitem">Interactive HTML</button>
+            <button class="export-opt" data-format="embed" role="menuitem">Embed code</button>
+            <button class="export-opt" data-format="sop" role="menuitem">Copy as SOP</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="main">
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">Steps</div>
+        <div id="step-list" class="step-list"></div>
+      </aside>
+
+      <main class="content">
+        <div class="screenshot-area" id="screenshot-area">
+          <div id="demo-chrome" class="demo-chrome hidden">
+            <div class="demo-header-left">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" fill="#6366f1"/>
+                <path d="M8 12l3 3 5-5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="demo-header-logo">Guidely</span>
+              <span class="demo-header-divider"></span>
+              <span id="demo-header-title" class="demo-header-title"></span>
+            </div>
+            <button id="demo-exit-mode" type="button" class="demo-exit-btn">Exit</button>
+          </div>
+          <div id="demo-backdrop" class="demo-backdrop hidden" aria-hidden="true">
+            <div id="demo-highlight" class="demo-highlight hidden"></div>
+          </div>
+          <div id="demo-spotlight" class="demo-spotlight hidden"></div>
+          <div id="demo-browser-frame" class="demo-browser-frame">
+            <div class="demo-browser-bar" aria-hidden="true">
+              <div class="demo-browser-dots">
+                <span class="demo-browser-dot dot-red"></span>
+                <span class="demo-browser-dot dot-yellow"></span>
+                <span class="demo-browser-dot dot-green"></span>
+              </div>
+              <div class="demo-browser-url" id="demo-browser-url"></div>
+              <div class="demo-browser-dots-spacer"></div>
+            </div>
+            <div class="screenshot-wrapper" id="screenshot-wrapper">
+              <img id="screenshot-img" class="screenshot-img" src="" alt="Step screenshot">
+              <img id="screenshot-img-next" class="screenshot-img-next" src="" alt="">
+              <video id="screenshot-video" class="screenshot-img" style="display:none;" muted playsinline controls></video>
+              <div id="click-indicator" class="click-indicator" style="display:none;"></div>
+            </div>
+          </div>
+          <div id="demo-hotspot" class="demo-hotspot hidden"></div>
+          <div id="demo-focus-progress" class="demo-focus-progress hidden">
+            <span id="demo-focus-progress-text">1 / 1</span>
+          </div>
+          <div id="demo-cursor" class="demo-cursor hidden"></div>
+          <div id="demo-typing-overlay" class="demo-typing-overlay hidden">
+            <span id="demo-typing-text" class="demo-typing-text"></span>
+          </div>
+          <div id="demo-card" class="demo-card hidden">
+            <div class="demo-card-header">
+              <span id="demo-step-badge" class="demo-step-badge">1</span>
+            </div>
+            <div id="demo-description" class="demo-description">Step description</div>
+            <div class="demo-card-footer">
+              <span id="demo-progress-text" class="demo-progress-text">1 of 1</span>
+              <div class="demo-card-actions">
+                <button id="demo-prev" class="demo-nav-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+                  <span id="demo-prev-label">Back</span>
+                </button>
+                <button id="demo-next" class="demo-nav-btn primary">
+                  <span id="demo-next-label">Next</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div id="demo-bottom-progress" class="demo-bottom-progress hidden">
+            <div id="demo-dots" class="demo-dots"></div>
+            <div id="demo-progress-fill" class="demo-progress-fill" aria-hidden="true"></div>
+          </div>
+          <div id="no-screenshot" class="no-screenshot hidden">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="#cbd5e1" stroke-width="2"/><path d="M3 9h18" stroke="#cbd5e1" stroke-width="2"/></svg>
+            <p>No screenshot available</p>
+          </div>
+        </div>
+
+        <div id="frame-filmstrip" class="frame-filmstrip hidden" aria-label="Typing frames"></div>
+
+        <div class="step-info">
+          <div class="step-badge" id="step-badge">1</div>
+          <div id="step-description" class="step-description" contenteditable="true" spellcheck="false">Step description</div>
+          <div class="nav-buttons">
+            <button id="btn-prev" class="nav-btn prev" title="Previous (←)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+              <span id="btn-prev-label">Prev</span>
+            </button>
+            <button id="btn-next" class="nav-btn next" title="Next (→)">
+              <span id="btn-next-label">Next</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Offscreen canvas used to render annotated frames for PNG/PDF/GIF/Video. -->
+  <canvas id="export-canvas" class="export-canvas-hidden" aria-hidden="true"></canvas>
+
+  <!-- Export options modal (FPS / resolution / scope, like Supademo's Download tab). -->
+  <div id="export-modal" class="export-modal hidden" role="dialog" aria-modal="true" aria-labelledby="export-modal-title">
+    <div class="export-modal-backdrop" data-close="1"></div>
+    <div class="export-modal-card">
+      <div class="export-modal-head">
+        <h3 id="export-modal-title">Export</h3>
+        <button id="export-modal-close" class="export-icon-btn" data-close="1" title="Close" aria-label="Close">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div id="export-modal-body" class="export-modal-body"></div>
+      <div class="export-modal-foot">
+        <button id="export-cancel" class="btn-action" data-close="1">Cancel</button>
+        <button id="export-run" class="btn-action primary">Download</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Embed-code dialog. -->
+  <div id="embed-modal" class="export-modal hidden" role="dialog" aria-modal="true" aria-labelledby="embed-modal-title">
+    <div class="export-modal-backdrop" data-close="1"></div>
+    <div class="export-modal-card embed-card">
+      <div class="export-modal-head">
+        <h3 id="embed-modal-title">Embed this guide</h3>
+        <button class="export-icon-btn" data-close="1" title="Close" aria-label="Close">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="export-modal-body">
+        <p class="embed-hint">First export the <strong>Interactive HTML</strong> file and host it (any static host or your own server). Then paste a snippet below, replacing <code>GUIDE_URL</code> with the hosted file's URL.</p>
+        <label class="embed-label">Inline iframe</label>
+        <div class="embed-field">
+          <textarea id="embed-iframe-code" class="embed-code" readonly rows="3"></textarea>
+          <button class="btn-action embed-copy" data-copy="embed-iframe-code">Copy</button>
+        </div>
+        <label class="embed-label">Popup button</label>
+        <div class="embed-field">
+          <textarea id="embed-popup-code" class="embed-code" readonly rows="5"></textarea>
+          <button class="btn-action embed-copy" data-copy="embed-popup-code">Copy</button>
+        </div>
+      </div>
+      <div class="export-modal-foot">
+        <button class="btn-action" data-close="1">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Progress overlay for long-running exports (GIF / video encoding). -->
+  <div id="export-progress" class="export-progress hidden" aria-hidden="true">
+    <div class="export-progress-card">
+      <div class="export-spinner"></div>
+      <div id="export-progress-text">Working…</div>
+      <div class="export-progress-bar"><div id="export-progress-fill"></div></div>
+    </div>
+  </div>
+
+  <script src="../storage/prefs-repo.js"></script>
+  <script src="../storage/media-repo.js"></script>
+  <script src="vendor/jspdf.umd.min.js"></script>
+  <script src="vendor/gif.js"></script>
+  <script src="export-renderer.js"></script>
+  <script src="guide.js"></script>
+</body>
+</html>

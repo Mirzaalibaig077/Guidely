@@ -1,0 +1,31 @@
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      # Compose auto-loads .env from the same directory as this compose file
+      # and makes its values available for variable substitution. Listing arg
+      # names with no value tells Compose to inherit them from that env — so
+      # as long as .env contains these keys, the Dockerfile ARGs of the same
+      # name are populated at build time.
+      args:
+        - NEXT_PUBLIC_API_URL
+        - NEXT_PUBLIC_IMAGE_HOST
+    image: guidely-frontend:latest
+    container_name: guidely-frontend
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "3000:3000"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

@@ -1,0 +1,53 @@
+name: Deploy Backend
+
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: Branch to deploy
+        type: string
+        required: true
+        default: main
+
+permissions: {}
+
+concurrency:
+  group: deploy-backend
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Deploy to self-hosted server
+    runs-on: [self-hosted, guidely-demo-server-backend-self-hosted]
+    timeout-minutes: 20
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout ${{ inputs.branch }}
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branch }}
+          fetch-depth: 1
+          clean: false
+
+      - name: Verify .env exists
+        run: |
+          if [ ! -f .env ]; then
+            echo "::error::.env file is missing on the runner. Place it at the repo root on the self-hosted server."
+            exit 1
+          fi
+
+      - name: Build images
+        run: docker compose -f docker-compose.yml build --pull
+
+      - name: Start services
+        run: docker compose -f docker-compose.yml up -d --remove-orphans
+
+      - name: Prune dangling images
+        if: success()
+        run: docker image prune -f
+
+      - name: Show service status
+        if: always()
+        run: docker compose -f docker-compose.yml ps

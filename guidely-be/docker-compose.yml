@@ -1,0 +1,49 @@
+name: guidely
+
+services:
+  db:
+    image: postgres:18-alpine
+    container_name: guidely-postgres
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - postgres_data:/var/lib/postgresql
+    ports:
+      - "5432:5432"
+    networks:
+      - guidely-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: guidely-backend:latest
+    container_name: guidely-api
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - static_media:/app/static
+    networks:
+      - guidely-network
+    stop_grace_period: 30s
+
+volumes:
+  postgres_data:
+  static_media:
+
+networks:
+  guidely-network:
+    driver: bridge

@@ -1,0 +1,279 @@
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e5]:
+        - generic [ref=e7]:
+          - button "Back" [ref=e8] [cursor=pointer]:
+            - generic [ref=e9]:
+              - img [ref=e10]
+              - generic [ref=e12]: Back
+          - button "Bigthundermarine Demo" [ref=e14] [cursor=pointer]:
+            - text: Bigthundermarine Demo
+            - img [ref=e15]
+        - generic [ref=e17]:
+          - button "Demo Utility Menu" [ref=e19] [cursor=pointer]:
+            - img [ref=e21]
+          - button "Comments" [ref=e24] [cursor=pointer]:
+            - img [ref=e26]
+          - button "Analytics" [ref=e29] [cursor=pointer]:
+            - img [ref=e31]
+          - button "Edit" [ref=e34] [cursor=pointer]:
+            - generic [ref=e35]:
+              - img [ref=e36]
+              - generic [ref=e38]: Edit
+          - button "Share" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e44]: Share
+      - generic [ref=e47]:
+        - region "Interactive demo" [ref=e48]:
+          - generic [ref=e49]:
+            - generic [ref=e50]:
+              - generic [ref=e51]:
+                - generic [ref=e60]: Bigthundermarine Demo
+                - button "Open in full screen" [ref=e62]:
+                  - img [ref=e63]
+              - button "Created on Supademo Zoom out image" [ref=e317] [cursor=pointer]:
+                - toolbar [ref=e295]:
+                  - generic [ref=e69]:
+                    - button [ref=e318]
+                    - button [ref=e297]
+                    - button [ref=e320]
+                    - button [ref=e299]
+                    - button [ref=e300]
+                    - button [ref=e301]
+                    - button [ref=e302]
+                    - button [ref=e303]
+                    - button [ref=e304]
+                    - button [ref=e305]
+                    - button [ref=e306]:
+                      - img [ref=e93]
+                  - generic [ref=e95]:
+                    - group [ref=e307]:
+                      - generic [ref=e97]: Playback controls
+                      - button [disabled] [ref=e308]:
+                        - generic [ref=e100]:
+                          - img [ref=e102]
+                          - img [ref=e105]
+                      - button [ref=e309]:
+                        - generic [ref=e110]:
+                          - img [ref=e112]
+                          - img [ref=e115]
+                      - button [ref=e310]:
+                        - img [ref=e119]
+                      - button [ref=e311]:
+                        - generic [ref=e123]:
+                          - img [ref=e125]
+                          - img [ref=e128]
+                    - generic [ref=e131]: Annotation controls
+                    - group [ref=e314]:
+                      - generic [ref=e134]: View controls
+                      - button [ref=e315]:
+                        - img [ref=e137]
+                - button "Created on Supademo" [ref=e139]:
+                  - generic [ref=e140]:
+                    - img "Supademo Logo" [ref=e141]
+                    - paragraph [ref=e142]: Created on Supademo
+                - button "Zoom out image" [ref=e322]:
+                  - generic:
+                    - button "Play video"
+                  - img "Demo step 4" [ref=e324]
+                  - button "Go to next step" [expanded] [ref=e325]
+            - dialog "Hotspot content" [ref=e329]:
+              - button "Go to next step" [ref=e330]:
+                - paragraph [ref=e334]: Click on "Type1".
+                - img
+                - generic [ref=e336]:
+                  - generic [ref=e338]: 4 of 16
+                  - generic [ref=e339]:
+                    - button "Previous step" [ref=e340]:
+                      - img [ref=e342]
+                    - button "Next step" [ref=e344]:
+                      - img [ref=e346]
+        - generic [ref=e156]:
+          - generic [ref=e158]:
+            - generic [ref=e159]:
+              - heading "Bigthundermarine Demo" [level=1] [ref=e160]
+              - generic [ref=e161]:
+                - img "Author profile" [ref=e162]
+                - generic [ref=e163]:
+                  - paragraph [ref=e164]: Abdul Ahad Mirza
+                  - paragraph [ref=e165]: "Updated: Jun 02, 2026"
+            - button "Copy Link" [ref=e167] [cursor=pointer]:
+              - generic:
+                - img
+              - generic [ref=e169]: Copy Link
+          - generic [ref=e171]:
+            - paragraph [ref=e172]: Description
+            - paragraph [ref=e173]: Click through a step-by-step, interactive demo walkthrough of Bigthundermarine, powered by Supademo.
+          - generic [ref=e174]:
+            - button "Steps" [expanded] [ref=e176] [cursor=pointer]:
+              - text: Steps
+              - img [ref=e177]
+            - generic [ref=e180]:
+              - button "1 Video step" [ref=e182] [cursor=pointer]:
+                - generic [ref=e183]:
+                  - generic [ref=e184]: "1"
+                  - generic [ref=e187]: Video step
+              - button "2 Once that's done, click on \"Ski and Wakeboard\"." [ref=e189] [cursor=pointer]:
+                - generic [ref=e190]:
+                  - generic [ref=e191]: "2"
+                  - generic [ref=e194]: Once that's done, click on "Ski and Wakeboard".
+              - button "3 Video step" [ref=e196] [cursor=pointer]:
+                - generic [ref=e197]:
+                  - generic [ref=e198]: "3"
+                  - generic [ref=e201]: Video step
+              - button "4 Click on \"Type1\"." [ref=e203] [cursor=pointer]:
+                - generic [ref=e204]:
+                  - generic [ref=e205]: "4"
+                  - generic [ref=e208]: Click on "Type1".
+              - button "5 Click on \"Condition\"." [ref=e210] [cursor=pointer]:
+                - generic [ref=e211]:
+                  - generic [ref=e212]: "5"
+                  - generic [ref=e215]: Click on "Condition".
+              - button "6 Afterwards, click on \"New\"." [ref=e217] [cursor=pointer]:
+                - generic [ref=e218]:
+                  - generic [ref=e219]: "6"
+                  - generic [ref=e222]: Afterwards, click on "New".
+              - 'button "7 Click on \"Sort By: Highest Price...\"." [ref=e224] [cursor=pointer]':
+                - generic [ref=e225]:
+                  - generic [ref=e226]: "7"
+                  - generic [ref=e229]: "Click on \"Sort By: Highest Price...\"."
+              - 'button "8 Afterwards, click on \"Sort By: Highest Price...\"." [ref=e231] [cursor=pointer]':
+                - generic [ref=e232]:
+                  - generic [ref=e233]: "8"
+                  - generic [ref=e236]: "Afterwards, click on \"Sort By: Highest Price...\"."
+              - button "9 After, click on \"Lowest Price\"." [ref=e238] [cursor=pointer]:
+                - generic [ref=e239]:
+                  - generic [ref=e240]: "9"
+                  - generic [ref=e243]: After, click on "Lowest Price".
+              - button "10 Following that, click here." [ref=e245] [cursor=pointer]:
+                - generic [ref=e246]:
+                  - generic [ref=e247]: "10"
+                  - generic [ref=e250]: Following that, click here.
+              - button "11 Video step" [ref=e252] [cursor=pointer]:
+                - generic [ref=e253]:
+                  - generic [ref=e254]: "11"
+                  - generic [ref=e257]: Video step
+              - button "12 Click here." [ref=e259] [cursor=pointer]:
+                - generic [ref=e260]:
+                  - generic [ref=e261]: "12"
+                  - generic [ref=e264]: Click here.
+              - button "13 Click here." [ref=e266] [cursor=pointer]:
+                - generic [ref=e267]:
+                  - generic [ref=e268]: "13"
+                  - generic [ref=e271]: Click here.
+              - button "14 Click on the element." [ref=e273] [cursor=pointer]:
+                - generic [ref=e274]:
+                  - generic [ref=e275]: "14"
+                  - generic [ref=e278]: Click on the element.
+              - button "15 Next up, click here." [ref=e280] [cursor=pointer]:
+                - generic [ref=e281]:
+                  - generic [ref=e282]: "15"
+                  - generic [ref=e285]: Next up, click here.
+              - button "16 To end, click on the element." [ref=e287] [cursor=pointer]:
+                - generic [ref=e288]:
+                  - generic [ref=e289]: "16"
+                  - generic [ref=e292]: To end, click on the element.
+    - region "Notifications Alt+T"
+  - alert [ref=e293]
+  - iframe [ref=e316]:
+    
+  - dialog [ref=e348]:
+    - generic [ref=e352]:
+      - navigation [ref=e353]:
+        - generic [ref=e354]:
+          - button "Links" [ref=e355] [cursor=pointer]:
+            - img [ref=e356]
+            - text: Links
+          - button "Embeds" [active] [ref=e358] [cursor=pointer]:
+            - img [ref=e359]
+            - text: Embeds
+          - button "Download" [ref=e361] [cursor=pointer]:
+            - img [ref=e362]
+            - text: Download
+          - button "Branding" [ref=e364] [cursor=pointer]:
+            - img [ref=e365]
+            - text: Branding
+          - button "Settings" [ref=e367] [cursor=pointer]:
+            - img [ref=e368]
+            - text: Settings
+        - generic [ref=e371]:
+          - button "Share on X (Twitter)" [ref=e372] [cursor=pointer]:
+            - img [ref=e373]
+          - button "Share on LinkedIn" [ref=e375] [cursor=pointer]:
+            - img [ref=e376]
+          - button "Share on Facebook" [ref=e378] [cursor=pointer]:
+            - img [ref=e379]
+          - button "Share via Email" [ref=e381] [cursor=pointer]:
+            - img [ref=e382]
+      - generic [ref=e461]:
+        - heading "Embed" [level=3] [ref=e463]
+        - generic [ref=e464]:
+          - generic [ref=e465]:
+            - generic [ref=e466]:
+              - generic [ref=e467]:
+                - generic [ref=e468]:
+                  - paragraph [ref=e469]: Inline Embed
+                  - button "Help with inline embed" [ref=e470] [cursor=pointer]:
+                    - img [ref=e471]
+                - paragraph [ref=e473]: Drive adoption by embedding Supademo into 100s of platforms!
+              - button "Copy Code" [ref=e474] [cursor=pointer]:
+                - generic:
+                  - img
+                - generic [ref=e476]: Copy Code
+            - generic [ref=e478]:
+              - generic "Intercom" [ref=e479]:
+                - img "Intercom" [ref=e480]
+              - generic "Notion" [ref=e481]:
+                - img "Notion" [ref=e482]
+              - generic "Gitbook" [ref=e483]:
+                - img "Gitbook" [ref=e484]
+              - generic "HubSpot" [ref=e485]:
+                - img "HubSpot" [ref=e486]
+              - generic "Webflow" [ref=e487]:
+                - img "Webflow" [ref=e488]
+              - generic "HelpScout" [ref=e489]:
+                - img "HelpScout" [ref=e490]
+              - generic "HTML" [ref=e491]:
+                - img "HTML" [ref=e492]
+              - link "+more" [ref=e493] [cursor=pointer]:
+                - /url: https://docs.supademo.com/sharing/embed-online
+                - text: +more
+                - img [ref=e494]
+          - separator [ref=e496]
+          - generic [ref=e497]:
+            - generic [ref=e498]:
+              - generic [ref=e499]:
+                - generic [ref=e500]:
+                  - paragraph [ref=e501]: Popup Embed
+                  - link "Learn more about Popup Embed" [ref=e502] [cursor=pointer]:
+                    - /url: https://docs.supademo.com/share/embed/popup-embed
+                    - img [ref=e503]
+                - paragraph [ref=e505]: Add a clickable button or link that opens your demo in a popup overlay
+              - button "Preview" [ref=e506] [cursor=pointer]:
+                - generic:
+                  - img
+                - generic [ref=e508]: Preview
+            - generic [ref=e509]:
+              - generic [ref=e510]:
+                - paragraph [ref=e511]: "Step 1: Add this code inside the <head> or <body> tags."
+                - generic [ref=e512]:
+                  - code [ref=e514]: <script src="https://script.supademo.com/supademo.js"></script>
+                  - button "Copy SDK code" [ref=e515] [cursor=pointer]:
+                    - img [ref=e516]
+              - generic [ref=e518]:
+                - paragraph [ref=e519]: "Step 2: Add a clickable button that opens your demo in a popup overlay."
+                - generic [ref=e520]:
+                  - tablist "Framework options" [ref=e521]:
+                    - tab "HTML" [selected] [ref=e522] [cursor=pointer]
+                    - tab "React" [ref=e523] [cursor=pointer]
+                    - tab "Angular" [ref=e524] [cursor=pointer]
+                    - tab "Vue.js" [ref=e525] [cursor=pointer]
+                    - tab "Svelte" [ref=e526] [cursor=pointer]
+                    - button "Copy popup trigger code" [ref=e527] [cursor=pointer]:
+                      - img [ref=e528]
+                  - tabpanel "HTML" [ref=e530]:
+                    - code [ref=e532]:
+                      - text: <button onclick="Supademo.open('cmpwf6qn060o8qmy79mj7fb4y')"> Try the tour
+                      - text: </button>

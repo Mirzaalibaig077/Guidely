@@ -1,0 +1,326 @@
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e5]:
+        - generic [ref=e7]:
+          - button "Back" [ref=e8] [cursor=pointer]:
+            - generic [ref=e9]:
+              - img [ref=e10]
+              - generic [ref=e12]: Back
+          - button "Bigthundermarine Demo" [ref=e14] [cursor=pointer]:
+            - text: Bigthundermarine Demo
+            - img [ref=e15]
+        - generic [ref=e17]:
+          - button "Demo Utility Menu" [ref=e19] [cursor=pointer]:
+            - img [ref=e21]
+          - button "Comments" [ref=e24] [cursor=pointer]:
+            - img [ref=e26]
+          - button "Analytics" [ref=e29] [cursor=pointer]:
+            - img [ref=e31]
+          - button "Edit" [ref=e34] [cursor=pointer]:
+            - generic [ref=e35]:
+              - img [ref=e36]
+              - generic [ref=e38]: Edit
+          - button "Share" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e44]: Share
+      - generic [ref=e47]:
+        - region "Interactive demo" [ref=e48]:
+          - generic [ref=e49]:
+            - generic [ref=e50]:
+              - generic [ref=e51]:
+                - generic [ref=e60]: Bigthundermarine Demo
+                - button "Open in full screen" [ref=e62]:
+                  - img [ref=e63]
+              - button "Created on Supademo Zoom out image" [ref=e317] [cursor=pointer]:
+                - toolbar [ref=e295]:
+                  - generic [ref=e69]:
+                    - button [ref=e318]
+                    - button [ref=e297]
+                    - button [ref=e320]
+                    - button [ref=e299]
+                    - button [ref=e300]
+                    - button [ref=e301]
+                    - button [ref=e302]
+                    - button [ref=e303]
+                    - button [ref=e304]
+                    - button [ref=e305]
+                    - button [ref=e306]:
+                      - img [ref=e93]
+                  - generic [ref=e95]:
+                    - group [ref=e307]:
+                      - generic [ref=e97]: Playback controls
+                      - button [disabled] [ref=e308]:
+                        - generic [ref=e100]:
+                          - img [ref=e102]
+                          - img [ref=e105]
+                      - button [ref=e309]:
+                        - generic [ref=e110]:
+                          - img [ref=e112]
+                          - img [ref=e115]
+                      - button [ref=e310]:
+                        - img [ref=e119]
+                      - button [ref=e311]:
+                        - generic [ref=e123]:
+                          - img [ref=e125]
+                          - img [ref=e128]
+                    - generic [ref=e131]: Annotation controls
+                    - group [ref=e314]:
+                      - generic [ref=e134]: View controls
+                      - button [ref=e315]:
+                        - img [ref=e137]
+                - button "Created on Supademo" [ref=e139]:
+                  - generic [ref=e140]:
+                    - img "Supademo Logo" [ref=e141]
+                    - paragraph [ref=e142]: Created on Supademo
+                - button "Zoom out image" [ref=e322]:
+                  - generic:
+                    - button "Play video"
+                  - img "Demo step 4" [ref=e324]
+                  - button "Go to next step" [expanded] [ref=e325]
+            - dialog "Hotspot content" [ref=e329]:
+              - button "Go to next step" [ref=e330]:
+                - paragraph [ref=e334]: Click on "Type1".
+                - img
+                - generic [ref=e336]:
+                  - generic [ref=e338]: 4 of 16
+                  - generic [ref=e339]:
+                    - button "Previous step" [ref=e340]:
+                      - img [ref=e342]
+                    - button "Next step" [ref=e344]:
+                      - img [ref=e346]
+        - generic [ref=e156]:
+          - generic [ref=e158]:
+            - generic [ref=e159]:
+              - heading "Bigthundermarine Demo" [level=1] [ref=e160]
+              - generic [ref=e161]:
+                - img "Author profile" [ref=e162]
+                - generic [ref=e163]:
+                  - paragraph [ref=e164]: Abdul Ahad Mirza
+                  - paragraph [ref=e165]: "Updated: Jun 02, 2026"
+            - button "Copy Link" [ref=e167] [cursor=pointer]:
+              - generic:
+                - img
+              - generic [ref=e169]: Copy Link
+          - generic [ref=e171]:
+            - paragraph [ref=e172]: Description
+            - paragraph [ref=e173]: Click through a step-by-step, interactive demo walkthrough of Bigthundermarine, powered by Supademo.
+          - generic [ref=e174]:
+            - button "Steps" [expanded] [ref=e176] [cursor=pointer]:
+              - text: Steps
+              - img [ref=e177]
+            - generic [ref=e180]:
+              - button "1 Video step" [ref=e182] [cursor=pointer]:
+                - generic [ref=e183]:
+                  - generic [ref=e184]: "1"
+                  - generic [ref=e187]: Video step
+              - button "2 Once that's done, click on \"Ski and Wakeboard\"." [ref=e189] [cursor=pointer]:
+                - generic [ref=e190]:
+                  - generic [ref=e191]: "2"
+                  - generic [ref=e194]: Once that's done, click on "Ski and Wakeboard".
+              - button "3 Video step" [ref=e196] [cursor=pointer]:
+                - generic [ref=e197]:
+                  - generic [ref=e198]: "3"
+                  - generic [ref=e201]: Video step
+              - button "4 Click on \"Type1\"." [ref=e203] [cursor=pointer]:
+                - generic [ref=e204]:
+                  - generic [ref=e205]: "4"
+                  - generic [ref=e208]: Click on "Type1".
+              - button "5 Click on \"Condition\"." [ref=e210] [cursor=pointer]:
+                - generic [ref=e211]:
+                  - generic [ref=e212]: "5"
+                  - generic [ref=e215]: Click on "Condition".
+              - button "6 Afterwards, click on \"New\"." [ref=e217] [cursor=pointer]:
+                - generic [ref=e218]:
+                  - generic [ref=e219]: "6"
+                  - generic [ref=e222]: Afterwards, click on "New".
+              - 'button "7 Click on \"Sort By: Highest Price...\"." [ref=e224] [cursor=pointer]':
+                - generic [ref=e225]:
+                  - generic [ref=e226]: "7"
+                  - generic [ref=e229]: "Click on \"Sort By: Highest Price...\"."
+              - 'button "8 Afterwards, click on \"Sort By: Highest Price...\"." [ref=e231] [cursor=pointer]':
+                - generic [ref=e232]:
+                  - generic [ref=e233]: "8"
+                  - generic [ref=e236]: "Afterwards, click on \"Sort By: Highest Price...\"."
+              - button "9 After, click on \"Lowest Price\"." [ref=e238] [cursor=pointer]:
+                - generic [ref=e239]:
+                  - generic [ref=e240]: "9"
+                  - generic [ref=e243]: After, click on "Lowest Price".
+              - button "10 Following that, click here." [ref=e245] [cursor=pointer]:
+                - generic [ref=e246]:
+                  - generic [ref=e247]: "10"
+                  - generic [ref=e250]: Following that, click here.
+              - button "11 Video step" [ref=e252] [cursor=pointer]:
+                - generic [ref=e253]:
+                  - generic [ref=e254]: "11"
+                  - generic [ref=e257]: Video step
+              - button "12 Click here." [ref=e259] [cursor=pointer]:
+                - generic [ref=e260]:
+                  - generic [ref=e261]: "12"
+                  - generic [ref=e264]: Click here.
+              - button "13 Click here." [ref=e266] [cursor=pointer]:
+                - generic [ref=e267]:
+                  - generic [ref=e268]: "13"
+                  - generic [ref=e271]: Click here.
+              - button "14 Click on the element." [ref=e273] [cursor=pointer]:
+                - generic [ref=e274]:
+                  - generic [ref=e275]: "14"
+                  - generic [ref=e278]: Click on the element.
+              - button "15 Next up, click here." [ref=e280] [cursor=pointer]:
+                - generic [ref=e281]:
+                  - generic [ref=e282]: "15"
+                  - generic [ref=e285]: Next up, click here.
+              - button "16 To end, click on the element." [ref=e287] [cursor=pointer]:
+                - generic [ref=e288]:
+                  - generic [ref=e289]: "16"
+                  - generic [ref=e292]: To end, click on the element.
+    - region "Notifications Alt+T"
+  - alert [ref=e293]
+  - iframe [ref=e316]:
+    
+  - dialog [ref=e348]:
+    - generic [ref=e352]:
+      - navigation [ref=e353]:
+        - generic [ref=e354]:
+          - button "Links" [ref=e355] [cursor=pointer]:
+            - img [ref=e356]
+            - text: Links
+          - button "Embeds" [ref=e358] [cursor=pointer]:
+            - img [ref=e359]
+            - text: Embeds
+          - button "Download" [active] [ref=e361] [cursor=pointer]:
+            - img [ref=e362]
+            - text: Download
+          - button "Branding" [ref=e364] [cursor=pointer]:
+            - img [ref=e365]
+            - text: Branding
+          - button "Settings" [ref=e367] [cursor=pointer]:
+            - img [ref=e368]
+            - text: Settings
+        - generic [ref=e371]:
+          - button "Share on X (Twitter)" [ref=e372] [cursor=pointer]:
+            - img [ref=e373]
+          - button "Share on LinkedIn" [ref=e375] [cursor=pointer]:
+            - img [ref=e376]
+          - button "Share on Facebook" [ref=e378] [cursor=pointer]:
+            - img [ref=e379]
+          - button "Share via Email" [ref=e381] [cursor=pointer]:
+            - img [ref=e382]
+      - generic [ref=e533]:
+        - heading "Download" [level=3] [ref=e535]
+        - generic [ref=e536]:
+          - generic [ref=e537]:
+            - generic [ref=e538]:
+              - generic [ref=e539]:
+                - paragraph [ref=e540]: Download as Video or GIF
+                - button "Help with video and GIF export" [ref=e541] [cursor=pointer]:
+                  - img [ref=e542]
+              - button "Download" [ref=e544] [cursor=pointer]:
+                - generic:
+                  - img
+                - generic [ref=e546]: Download
+            - generic [ref=e547]:
+              - generic [ref=e548]:
+                - generic [ref=e549]:
+                  - heading "Export type" [level=4] [ref=e550]
+                  - group [ref=e552]:
+                    - button "GIF" [ref=e553] [cursor=pointer]:
+                      - generic [ref=e555]: GIF
+                    - button "Video" [ref=e556] [cursor=pointer]:
+                      - generic [ref=e558]: Video
+                - generic [ref=e559]:
+                  - heading "Frame rate" [level=4] [ref=e560]
+                  - group [ref=e562]:
+                    - button "30 FPS" [ref=e563] [cursor=pointer]:
+                      - generic [ref=e565]: 30 FPS
+                    - button "60 FPS" [ref=e566] [cursor=pointer]:
+                      - generic [ref=e568]: 60 FPS
+                - generic [ref=e569]:
+                  - heading "Resolution" [level=4] [ref=e571]
+                  - group [ref=e573]:
+                    - button "480p" [ref=e574] [cursor=pointer]:
+                      - generic [ref=e576]: 480p
+                    - button "720p" [ref=e577] [cursor=pointer]:
+                      - generic [ref=e579]: 720p
+                    - button "1080p" [ref=e580] [cursor=pointer]:
+                      - generic [ref=e582]: 1080p
+                    - button "4K" [ref=e583] [cursor=pointer]:
+                      - generic [ref=e584]:
+                        - img [ref=e585]
+                        - generic [ref=e587]: 4K
+              - generic [ref=e588]:
+                - generic [ref=e589]:
+                  - heading "Slide Duration" [level=4] [ref=e590]:
+                    - text: Slide Duration
+                    - img [ref=e591]
+                  - group [ref=e594]:
+                    - button "3s" [ref=e595] [cursor=pointer]:
+                      - generic [ref=e597]: 3s
+                    - button "5s" [ref=e598] [cursor=pointer]:
+                      - generic [ref=e600]: 5s
+                    - button "7s" [ref=e601] [cursor=pointer]:
+                      - generic [ref=e603]: 7s
+                - generic [ref=e604]:
+                  - heading "Transition Delay" [level=4] [ref=e605]:
+                    - text: Transition Delay
+                    - img [ref=e606]
+                  - group [ref=e609]:
+                    - button "None" [ref=e610] [cursor=pointer]:
+                      - generic [ref=e612]: None
+                    - button "1s" [ref=e613] [cursor=pointer]:
+                      - generic [ref=e615]: 1s
+                    - button "2s" [ref=e616] [cursor=pointer]:
+                      - generic [ref=e618]: 2s
+                    - button "3s" [ref=e619] [cursor=pointer]:
+                      - generic [ref=e621]: 3s
+                    - button "5s" [ref=e622] [cursor=pointer]:
+                      - generic [ref=e624]: 5s
+          - separator [ref=e625]
+          - generic [ref=e626]:
+            - generic [ref=e627]:
+              - generic [ref=e628]:
+                - paragraph [ref=e629]: Download Offline Demo
+                - generic [ref=e630]: New
+                - button "Upgrade" [ref=e631] [cursor=pointer]:
+                  - img [ref=e632]
+                  - text: Upgrade
+              - paragraph [ref=e634]:
+                - text: Present anywhere without relying on Wi-Fi. Download for trade shows or conferences, then open it with the
+                - link "Offline Player" [ref=e635] [cursor=pointer]:
+                  - /url: /offline
+                - text: .
+            - button "Download" [disabled] [ref=e636]:
+              - generic:
+                - img
+              - generic [ref=e638]: Download
+          - separator [ref=e639]
+          - generic [ref=e641]:
+            - generic [ref=e642]:
+              - paragraph [ref=e643]: Copy as SOP Guide
+              - button "Help with SOP guide export" [ref=e644] [cursor=pointer]:
+                - img [ref=e645]
+            - button "Copy Steps" [ref=e649] [cursor=pointer]:
+              - generic:
+                - img
+              - generic [ref=e651]: Copy Steps
+          - separator [ref=e652]
+          - generic [ref=e654]:
+            - generic [ref=e655]:
+              - paragraph [ref=e656]: Download as PDF
+              - button "Help with PDF export" [ref=e657] [cursor=pointer]:
+                - img [ref=e658]
+            - button "Download" [ref=e660] [cursor=pointer]:
+              - generic:
+                - img
+              - generic [ref=e662]: Download
+          - separator [ref=e663]
+          - generic [ref=e665]:
+            - generic [ref=e666]:
+              - paragraph [ref=e667]: Download as PNG
+              - button "Help with PNG export" [ref=e668] [cursor=pointer]:
+                - img [ref=e669]
+            - button "Download" [ref=e671] [cursor=pointer]:
+              - generic:
+                - img
+              - generic [ref=e673]: Download

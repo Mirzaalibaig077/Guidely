@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Suppress focus outline on mouse clicks; keep it for keyboard navigation */
+*:focus:not(:focus-visible) {
+  outline: none;
+}
